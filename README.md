@@ -1,46 +1,52 @@
-# Awesome-Custom-Telemetry-Metrics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Custom Telemetry & Metrics Banner" width="100%" />
+</p>
 
-## Top Custom Telemetry & Metrics Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/OpenTelemetry-Compatible-blueviolet?style=flat-square&logo=opentelemetry" alt="OpenTelemetry Compatible" />
+  <img src="https://img.shields.io/badge/Prometheus-Ecosystem-E6522C?style=flat-square&logo=prometheus" alt="Prometheus Ecosystem" />
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Custom Telemetry & Metrics
 
+## 📈 Top Custom Telemetry, Time-Series Databases & Observability Metrics Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 
-*Focused on High-Scale Time-Series Storage, OpenTelemetry Metrics Pipelines, Prometheus Remote-Write Engines, Cardinality Control & Custom App Instrumentation*  
+*Focused on High-Scale Time-Series Storage, OpenTelemetry Metrics Pipelines, Prometheus Remote-Write Engines, Cardinality Control & Custom Application Instrumentation*  
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS observability platforms** and **open-source time-series projects** for **Custom Telemetry & Metrics**. These tools ingest, aggregate, downsample, store, and query custom application KPIs, OpenTelemetry histograms/counters/gauges, StatsD streams, and high-cardinality operational metrics across cloud-native, Kubernetes, and edge infrastructure.
 
+Whether you are an SRE, observability engineer, or platform architect evaluating **Datadog**, **Grafana Cloud**, **Chronosphere**, **New Relic**, or self-hosted **Prometheus**, **VictoriaMetrics**, **Netdata**, and **ClickHouse**, this guide helps you compare pricing, free-tier limits, company scale, and GitHub community adoption.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom Telemetry & Metrics**. These tools ingest, aggregate, downsample, store, and query custom application KPIs, OpenTelemetry histograms/counters/gauges, StatsD streams, and high-cardinality operational metrics across cloud-native and edge infrastructure.
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include Datadog Custom Metrics, Grafana Cloud (Mimir), Chronosphere, Promscale (Timescale), InfluxDB Cloud, VictoriaMetrics, New Relic, Honeycomb, Lightstep (ServiceNow Cloud Observability), and Axiom (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for high-performance time-series databases (`Prometheus`, `VictoriaMetrics`, `Grafana Mimir`, `Thanos`, `InfluxDB`, `TimescaleDB`, `QuestDB`, `GreptimeDB`), telemetry instrumentation & collection pipelines (`OpenTelemetry Collector`, `Vector`, `Telegraf`, `Grafana Alloy`), and metric aggregation proxies (`StatsD Exporter`, `Carbonapi / Graphite`) — ideal for SREs, observability engineers, and platform architects building scalable custom metrics infrastructure.
+The global observability, APM, and custom telemetry metrics market is estimated at **$25B–$30B+ annually** (growing at ~12–15% CAGR), driven by cloud-native microservices, Kubernetes adoption, and AI/LLM infrastructure monitoring. The sector is **moderately fragmented**: while public giants (ServiceNow, Datadog, Dynatrace, New Relic) command significant enterprise share, open-source standards (**OpenTelemetry**, **Prometheus**) and specialized high-cardinality challengers (**Grafana Labs**, **VictoriaMetrics**, **Chronosphere**, **ClickHouse**) prevent a winner-take-all monopoly.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,156 +61,127 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Axiom](https://axiom.co)** | Serverless telemetry and event datastore enabling high-cardinality metric queries, streaming aggregations, and low-cost object-storage retention. | $25/mo platform fee + usage (includes 1 TB/mo ingest, 100 GB storage) | Free forever: 500 GB/mo data ingest, 10 GB-hrs/mo query compute, 25 GB storage, 30-day retention | Axiom: $41.4M total VC funding (Series B) |
 | **[VictoriaMetrics Cloud](https://victoriametrics.com)** | Managed single-node and clustered VictoriaMetrics service providing high-compression Prometheus/OTLP metrics storage with predictable ingestion pricing. | ~$190/mo (entry-level managed tier: ~500k active series, ~16.6k datapoints/sec) | Cloud free trial available via sales/onboarding (open-source self-hosted version is free forever with no limits) | VictoriaMetrics: ~$5M–$10M est. ARR (bootstrapped/private) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub Stars (descending).*
 
-
-
-- **[Prometheus](https://github.com)**  
-
-  CNCF-graduated monitoring system and dimensional time-series database featuring pull-based scraping, OTLP receiver support, PromQL, and multi-language instrumentation SDKs.
-
-
-
-- **[VictoriaMetrics](https://github.com)**  
-
-  Fast, cost-effective, Prometheus-compatible open-source time-series database and monitoring solution delivering up to 7x better data compression and lower RAM usage at massive scale.
-
-
-
-- **[Grafana Mimir](https://github.com)**  
-
-  Horizontally scalable, multi-tenant open-source time-series database designed for 1B+ active series with object-storage persistence, query sharding, and Prometheus compatibility.
-
-
-
-- **[Thanos](https://github.com)**  
-
-  CNCF-incubating highly available Prometheus extension adding global federated querying, unlimited S3/GCS object-storage retention, and automatic metric downsampling.
-
-
-
-- **[InfluxDB](https://github.com)**  
-
-  Purpose-built open-source time-series database written in Rust and Go supporting high-throughput custom metrics, IoT sensor streams, and SQL/InfluxQL queries.
-
-
-
-- **[TimescaleDB](https://github.com)**  
-
-  Open-source time-series SQL database packaged as a PostgreSQL extension featuring automatic hypertable partitioning, columnar compression, and continuous aggregates.
-
-
-
-- **[QuestDB](https://github.com)**  
-
-  Ultra-fast open-source time-series database built in Java/C++ with SIMD acceleration and native InfluxDB Line Protocol (ILP) ingestion for sub-millisecond metric analytics.
-
-
-
-- **[GreptimeDB](https://github.com)**  
-
-  Cloud-native, distributed open-source time-series database written in Rust unifying metrics, logs, and events atop S3 object storage with SQL and PromQL support.
-
-
-
-- **[OpenTelemetry Collector](https://github.com)**  
-
-  Vendor-neutral telemetry proxy and processing pipeline receiving, aggregating, transforming, and exporting custom OTLP, Prometheus, and StatsD metrics.
-
-
-
-- **[Telegraf](https://github.com)**  
-
-  Plugin-driven server agent written in Go with 300+ input and output plugins for collecting custom application, database, hardware, and network metrics.
-
-
-
-- **[Vector](https://github.com)**  
-
-  High-performance observability data pipeline written in Rust capable of converting logs into custom metrics (`log_to_metric`), aggregating histograms, and routing to any TSDB.
-
-
-
-- **[Grafana Alloy](https://github.com)**  
-
-  OpenTelemetry Collector distribution with native Prometheus scraping, remote-write WAL buffering, and component-based metric relabeling pipelines.
-
-
-
-- **[Cortex](https://github.com)**  
-
-  CNCF-incubating horizontally scalable, multi-tenant Prometheus-as-a-Service storage engine supporting high-availability metric ingestion and PromQL evaluation.
-
-
-
-- **[OpenTSDB](https://github.com)**  
-
-  Distributed, scalable time-series database built atop Apache HBase and Cassandra engineered to store and serve billions of custom data points per day.
-
-
-
-- **[Graphite (Carbon / Whisper)](https://github.com)**  
-
-  Classic, battle-tested open-source enterprise graphing and numeric time-series storage system supporting hierarchical metric paths and rich mathematical functions.
-
-
-
-- **[Netdata](https://github.com)**  
-
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, per-second telemetry collection and storage engine featuring a custom high-compression database (`dbengine`) and zero-config application metric collectors.
 
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  The open-source analytics and interactive visualization platform for querying custom time-series metrics across Prometheus, Mimir, VictoriaMetrics, InfluxDB, and ClickHouse.
 
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  CNCF-graduated monitoring system and dimensional time-series database featuring pull-based scraping, OTLP receiver support, PromQL, and multi-language instrumentation SDKs.
 
-- **[StatsD Exporter (Prometheus)](https://github.com)** & **[Prometheus Pushgateway](https://github.com)**  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  Column-oriented OLAP database widely used for storing ultra-high-cardinality custom wide events, logs, and dimensional metrics with sub-second SQL aggregations.
 
-  Essential open-source bridges capturing UDP/TCP DogStatsD metrics and ephemeral batch-job custom metrics for scraping into Prometheus-compatible backends.
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+  OpenTelemetry-native observability platform built on ClickHouse unifying custom metrics, distributed traces, and logs in a single self-hosted or cloud interface.
 
+- **[InfluxDB](https://github.com/influxdata/influxdb)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
+  Purpose-built open-source time-series database written in Rust and Go supporting high-throughput custom metrics, IoT sensor streams, and SQL/InfluxQL queries.
 
+- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
+  Application performance monitor and observability analysis platform for distributed systems, supporting OpenTelemetry metrics, service mesh telemetry, and custom MAL/LAL pipelines.
 
-- **[OpenMetrics](https://github.com)**  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+  Open-source time-series SQL database packaged as a PostgreSQL extension featuring automatic hypertable partitioning, columnar compression, and continuous aggregates.
 
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  Cloud-native observability platform written in Rust for logs, metrics, and traces with S3-backed Parquet storage and PromQL/SQL querying.
+
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+  High-performance observability data pipeline written in Rust capable of converting logs into custom metrics (`log_to_metric`), aggregating histograms, and routing to any TSDB.
+
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  Fast, cost-effective, Prometheus-compatible open-source time-series database and monitoring solution delivering up to 7x better data compression and lower RAM usage at massive scale.
+
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+  Plugin-driven server agent written in Go with 300+ input and output plugins for collecting custom application, database, hardware, and network metrics.
+
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+  Ultra-fast open-source time-series database built in Java/C++ with SIMD acceleration and native InfluxDB Line Protocol (ILP) ingestion for sub-millisecond metric analytics.
+
+- **[Thanos](https://github.com/thanos-io/thanos)** [![GitHub stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers)  
+  CNCF-incubating highly available Prometheus extension adding global federated querying, unlimited S3/GCS object-storage retention, and automatic metric downsampling.
+
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+  Vendor-neutral telemetry proxy and processing pipeline receiving, aggregating, transforming, and exporting custom OTLP, Prometheus, and StatsD metrics.
+
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
+  Cloud-native, distributed open-source time-series database written in Rust unifying metrics, logs, and events atop S3 object storage with SQL and PromQL support.
+
+- **[Graphite (Graphite-Web)](https://github.com/graphite-project/graphite-web)** [![GitHub stars](https://img.shields.io/github/stars/graphite-project/graphite-web?style=social&color=white)](https://github.com/graphite-project/graphite-web/stargazers)  
+  Classic, battle-tested open-source enterprise graphing and numeric time-series storage system supporting hierarchical metric paths and rich mathematical functions.
+
+- **[Cortex](https://github.com/cortexproject/cortex)** [![GitHub stars](https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white)](https://github.com/cortexproject/cortex/stargazers)  
+  CNCF-incubating horizontally scalable, multi-tenant Prometheus-as-a-Service storage engine supporting high-availability metric ingestion and PromQL evaluation.
+
+- **[Grafana Mimir](https://github.com/grafana/mimir)** [![GitHub stars](https://img.shields.io/github/stars/grafana/mimir?style=social&color=white)](https://github.com/grafana/mimir/stargazers)  
+  Horizontally scalable, multi-tenant open-source time-series database designed for 1B+ active series with object-storage persistence, query sharding, and Prometheus compatibility.
+
+- **[OpenTSDB](https://github.com/OpenTSDB/opentsdb)** [![GitHub stars](https://img.shields.io/github/stars/OpenTSDB/opentsdb?style=social&color=white)](https://github.com/OpenTSDB/opentsdb/stargazers)  
+  Distributed, scalable time-series database built atop Apache HBase and Cassandra engineered to store and serve billions of custom data points per day.
+
+- **[Uptrace](https://github.com/uptrace/uptrace)** [![GitHub stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
+  OpenTelemetry-native APM and metrics tool backed by ClickHouse for querying custom metrics, traces, and logs with low storage overhead.
+
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+  OpenTelemetry Collector distribution with native Prometheus scraping, remote-write WAL buffering, and component-based metric relabeling pipelines.
+
+- **[Prometheus Pushgateway](https://github.com/prometheus/pushgateway)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/pushgateway?style=social&color=white)](https://github.com/prometheus/pushgateway/stargazers)  
+  Essential open-source bridge allowing ephemeral and batch jobs to expose custom metrics to Prometheus.
+
+- **[Sloth](https://github.com/slok/sloth)** [![GitHub stars](https://img.shields.io/github/stars/slok/sloth?style=social&color=white)](https://github.com/slok/sloth/stargazers)  
+  Easy-to-use Prometheus SLO generator creating multi-window, multi-burn-rate recording and alerting rules from custom SLI metrics.
+
+- **[Perses](https://github.com/perses/perses)** [![GitHub stars](https://img.shields.io/github/stars/perses/perses?style=social&color=white)](https://github.com/perses/perses/stargazers)  
+  CNCF-sandboxed, GitOps-friendly open-source dashboarding and visualization tool for Prometheus and custom telemetry metrics.
+
+- **[OpenMetrics](https://github.com/OpenObservability/OpenMetrics)** [![GitHub stars](https://img.shields.io/github/stars/OpenObservability/OpenMetrics?style=social&color=white)](https://github.com/OpenObservability/OpenMetrics/stargazers)  
   CNCF standard specification and reference parser for transmitting cloud-native metrics at scale with native exemplar and histogram support.
 
+- **[Pyrra](https://github.com/pyrra-dev/pyrra)** [![GitHub stars](https://img.shields.io/github/stars/pyrra-dev/pyrra?style=social&color=white)](https://github.com/pyrra-dev/pyrra/stargazers)  
+  Kubernetes-native SLO management tool for Prometheus that automates error-budget tracking and burn-rate alerts from custom SLIs.
 
+- **[StatsD Exporter (Prometheus)](https://github.com/prometheus/statsd_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/statsd_exporter?style=social&color=white)](https://github.com/prometheus/statsd_exporter/stargazers)  
+  Open-source bridge capturing UDP/TCP StatsD & DogStatsD custom metrics and exposing them for Prometheus scraping.
 
-### Additional Strong Open-Source Options
+### 🧩 Frameworks for Building Custom Systems
 
+Combine **OpenTelemetry SDKs + Collector** (instrumentation & aggregation), **VictoriaMetrics / Grafana Mimir / GreptimeDB** (high-scale time-series storage), **Grafana / Perses** (visualization & alerting), and **Pyrra / Sloth** (SLO tracking) for a sovereign Custom Telemetry & Metrics stack.
 
+---
 
-- **[Grafana](https://github.com)** and **[Perses](https://github.com)** for querying and visualizing custom time-series metrics across Prometheus, Mimir, VictoriaMetrics, and InfluxDB.
-
-- **[ClickHouse](https://github.com)** for storing ultra-high-cardinality custom wide events and dimensional metrics with sub-second SQL aggregations.
-
-- **[OpenTelemetry SDKs (Go, Python, Java, Rust, Node.js, .NET)](https://github.com)** for instrumenting custom counters, gauges, and exponential histograms directly inside application code.
-
-- **[Sloth](https://github.com)** and **[Pyrra](https://github.com)** for generating multi-window, multi-burn-rate SLO recording rules from custom SLI metrics.
-
-- Many community **VictoriaMetrics `vmagent` & Prometheus Relabeling** configs for dropping noisy high-cardinality labels before storage ingestion.
-
-
-
-**Frameworks for building custom systems**: Combine **OpenTelemetry SDKs + Collector** (instrumentation & aggregation), **VictoriaMetrics / Grafana Mimir / GreptimeDB** (high-scale time-series storage), **Grafana / Perses** (visualization & alerting), and **Pyrra / Sloth** (SLO tracking) for a sovereign Custom Telemetry & Metrics stack.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Custom-Telemetry-Metrics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Custom-Telemetry-Metrics&type=date&legend=top-left)
 
-Star the repo if you find it useful!
+---
 
+## 💖 Support
 
+Thank you for exploring **Awesome Custom Telemetry & Metrics**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and sharing it with your team or community
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
 
-## Disclaimer
+---
+
+## ⚠️ Disclaimer
+
+Pricing, free-tier limits, company valuations, and GitHub star counts are point-in-time estimates and may change. Always verify current details on the official vendor or project pages.
