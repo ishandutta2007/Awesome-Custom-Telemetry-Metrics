@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Datadog Custom Metrics](https://datadoghq.com)**  
-
-  Cloud observability platform supporting DogStatsD, OpenTelemetry, and agent-based custom application metrics with real-time distribution percentiles, forecasting, and anomaly alerts.
-
-
-
-- **[Grafana Cloud Metrics (Managed Mimir)](https://grafana.com)**  
-
-  Horizontally scalable, multi-tenant Prometheus and OpenTelemetry metrics service offering long-term object storage retention, adaptive metrics cardinality reduction, and global PromQL.
-
-
-
-- **[Chronosphere](https://chronosphere.io)**  
-
-  Cloud-native observability platform engineered specifically for massive Prometheus and OpenTelemetry metric scale with real-time control-plane shaping and cardinality management.
-
-
-
-- **[InfluxDB Cloud (InfluxData)](https://influxdata.com)**  
-
-  Serverless and dedicated cloud time-series database built on Apache Arrow and Parquet supporting SQL, InfluxQL, and Telegraf custom metric ingestion.
-
-
-
-- **[Timescale Cloud (Promscale Lineage)](https://timescale.com)**  
-
-  Cloud-native PostgreSQL time-series and analytical database powering high-ingest telemetry metrics, continuous aggregates, and full SQL + PromQL compatibility.
-
-
-
-- **[New Relic Metrics & Events](https://newrelic.com)**  
-
-  Dimensional metrics platform unifying OpenTelemetry, Prometheus remote-write, and custom event APIs with NRQL querying and automated baseline alerting.
-
-
-
-- **[Honeycomb](https://honeycomb.io)**  
-
-  High-cardinality observability platform combining wide structured events and OpenTelemetry metrics with BubbleUp visual outlier detection.
-
-
-
-- **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)**  
-
-  Metric and distributed trace platform correlating custom service metrics directly with deployment changes, SLOs, and upstream/downstream dependencies.
-
-
-
-- **[Axiom](https://axiom.co)**  
-
-  Serverless telemetry and event datastore enabling high-cardinality metric queries, streaming aggregations, and low-cost object-storage retention.
-
-
-
-- **[VictoriaMetrics Cloud](https://victoriametrics.com)**  
-
-  Managed single-node and clustered VictoriaMetrics service providing high-compression Prometheus/OTLP metrics storage with predictable ingestion pricing.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)** | Metric and distributed trace platform correlating custom service metrics directly with deployment changes, SLOs, and upstream/downstream dependencies. | Custom enterprise quote (billed by active time series & ingested GB) | No public self-serve free trial; enterprise PoC/demo via sales (EoL scheduled Mar 2026) | ServiceNow (NYSE: NOW): ~$10B+ revenue / ~$200B+ market cap ($512M Lightstep acquisition) |
+| **[Datadog Custom Metrics](https://datadoghq.com)** | Cloud observability platform supporting DogStatsD, OpenTelemetry, and agent-based custom application metrics with real-time distribution percentiles, forecasting, and anomaly alerts. | $15/host/mo (Infra Pro, includes 100 custom metrics/host; overages $5/100 metrics/mo) | Free forever: up to 5 hosts, 1-day metric retention; 14-day full-feature free trial | Datadog (NASDAQ: DDOG): ~$2.6B+ revenue / ~$45B+ market cap |
+| **[Grafana Cloud Metrics (Managed Mimir)](https://grafana.com)** | Horizontally scalable, multi-tenant Prometheus and OpenTelemetry metrics service offering long-term object storage retention, adaptive metrics cardinality reduction, and global PromQL. | $19/mo (Pro plan base + usage) | Free forever: 10,000 active metrics series, 50 GB logs, 50 GB traces, 3 users, 14-day retention | Grafana Labs: ~$600M+ ARR / ~$9B valuation |
+| **[New Relic Metrics & Events](https://newrelic.com)** | Dimensional metrics platform unifying OpenTelemetry, Prometheus remote-write, and custom event APIs with NRQL querying and automated baseline alerting. | $0.40/GB data ingest + $10/mo first full user ($99/mo additional on Standard) | Free forever: 100 GB/mo data ingest, 1 full platform user, unlimited basic users, 500 synthetic checks/mo | New Relic: ~$930M–$970M revenue / $6.5B take-private valuation |
+| **[Chronosphere](https://chronosphere.io)** | Cloud-native observability platform engineered specifically for massive Prometheus and OpenTelemetry metric scale with real-time control-plane shaping and cardinality management. | Custom enterprise quote (billed on persisted writes / DPPS) | No public self-serve free trial or free tier; targeted enterprise PoC via sales | Chronosphere: ~$150M–$160M+ ARR / $3.4B acquisition by Palo Alto Networks ($1.6B prior valuation) |
+| **[Timescale Cloud (Promscale Lineage)](https://timescale.com)** | Cloud-native PostgreSQL time-series and analytical database powering high-ingest telemetry metrics, continuous aggregates, and full SQL + PromQL compatibility. | ~$30/mo (Performance plan compute, billed hourly + ~$0.18/GiB-mo storage) | 30-day free trial on Performance plan (often with $1,000 promotional trial credit) | Timescale: ~$30M+ est. revenue / $1B+ unicorn valuation |
+| **[InfluxDB Cloud (InfluxData)](https://influxdata.com)** | Serverless and dedicated cloud time-series database built on Apache Arrow and Parquet supporting SQL, InfluxQL, and Telegraf custom metric ingestion. | Usage-based pay-as-you-go (billed by data ingest, query count, storage, and egress) | Free forever: 5 MB/5-min write rate, 300 MB/5-min query rate, 30-day retention, 2 buckets | InfluxData: ~$30M–$75M est. revenue / ~$250M–$500M est. valuation |
+| **[Honeycomb](https://honeycomb.io)** | High-cardinality observability platform combining wide structured events and OpenTelemetry metrics with BubbleUp visual outlier detection. | $150/mo (Pro plan: 50M events & 250M time-series data points/mo) | Free forever: 20M events/mo, 100M time-series data points/mo, 60-day retention | Honeycomb: ~$27M–$44M est. ARR / $480M Series C valuation |
+| **[Axiom](https://axiom.co)** | Serverless telemetry and event datastore enabling high-cardinality metric queries, streaming aggregations, and low-cost object-storage retention. | $25/mo platform fee + usage (includes 1 TB/mo ingest, 100 GB storage) | Free forever: 500 GB/mo data ingest, 10 GB-hrs/mo query compute, 25 GB storage, 30-day retention | Axiom: $41.4M total VC funding (Series B) |
+| **[VictoriaMetrics Cloud](https://victoriametrics.com)** | Managed single-node and clustered VictoriaMetrics service providing high-compression Prometheus/OTLP metrics storage with predictable ingestion pricing. | ~$190/mo (entry-level managed tier: ~500k active series, ~16.6k datapoints/sec) | Cloud free trial available via sales/onboarding (open-source self-hosted version is free forever with no limits) | VictoriaMetrics: ~$5M–$10M est. ARR (bootstrapped/private) |
 
 
 
