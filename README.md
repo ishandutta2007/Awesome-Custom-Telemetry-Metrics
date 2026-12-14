@@ -65,90 +65,90 @@ The global observability, APM, and custom telemetry metrics market is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, per-second telemetry collection and storage engine featuring a custom high-compression database (`dbengine`) and zero-config application metric collectors.
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   The open-source analytics and interactive visualization platform for querying custom time-series metrics across Prometheus, Mimir, VictoriaMetrics, InfluxDB, and ClickHouse.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   CNCF-graduated monitoring system and dimensional time-series database featuring pull-based scraping, OTLP receiver support, PromQL, and multi-language instrumentation SDKs.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Column-oriented OLAP database widely used for storing ultra-high-cardinality custom wide events, logs, and dimensional metrics with sub-second SQL aggregations.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   OpenTelemetry-native observability platform built on ClickHouse unifying custom metrics, distributed traces, and logs in a single self-hosted or cloud interface.
 
-- **[InfluxDB](https://github.com/influxdata/influxdb)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
+- **[InfluxDB](https://github.com/influxdata/influxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white)](https://github.com/influxdata/influxdb/stargazers)  
   Purpose-built open-source time-series database written in Rust and Go supporting high-throughput custom metrics, IoT sensor streams, and SQL/InfluxQL queries.
 
-- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
+- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
   Application performance monitor and observability analysis platform for distributed systems, supporting OpenTelemetry metrics, service mesh telemetry, and custom MAL/LAL pipelines.
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   Open-source time-series SQL database packaged as a PostgreSQL extension featuring automatic hypertable partitioning, columnar compression, and continuous aggregates.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   Cloud-native observability platform written in Rust for logs, metrics, and traces with S3-backed Parquet storage and PromQL/SQL querying.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance observability data pipeline written in Rust capable of converting logs into custom metrics (`log_to_metric`), aggregating histograms, and routing to any TSDB.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   Fast, cost-effective, Prometheus-compatible open-source time-series database and monitoring solution delivering up to 7x better data compression and lower RAM usage at massive scale.
 
-- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
   Plugin-driven server agent written in Go with 300+ input and output plugins for collecting custom application, database, hardware, and network metrics.
 
-- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   Ultra-fast open-source time-series database built in Java/C++ with SIMD acceleration and native InfluxDB Line Protocol (ILP) ingestion for sub-millisecond metric analytics.
 
-- **[Thanos](https://github.com/thanos-io/thanos)** [![GitHub stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers)  
+- **[Thanos](https://github.com/thanos-io/thanos)** [![GitHub_Stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers)  
   CNCF-incubating highly available Prometheus extension adding global federated querying, unlimited S3/GCS object-storage retention, and automatic metric downsampling.
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   Vendor-neutral telemetry proxy and processing pipeline receiving, aggregating, transforming, and exporting custom OTLP, Prometheus, and StatsD metrics.
 
-- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub_Stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
   Cloud-native, distributed open-source time-series database written in Rust unifying metrics, logs, and events atop S3 object storage with SQL and PromQL support.
 
-- **[Graphite (Graphite-Web)](https://github.com/graphite-project/graphite-web)** [![GitHub stars](https://img.shields.io/github/stars/graphite-project/graphite-web?style=social&color=white)](https://github.com/graphite-project/graphite-web/stargazers)  
+- **[Graphite (Graphite-Web)](https://github.com/graphite-project/graphite-web)** [![GitHub_Stars](https://img.shields.io/github/stars/graphite-project/graphite-web?style=social&color=white)](https://github.com/graphite-project/graphite-web/stargazers)  
   Classic, battle-tested open-source enterprise graphing and numeric time-series storage system supporting hierarchical metric paths and rich mathematical functions.
 
-- **[Cortex](https://github.com/cortexproject/cortex)** [![GitHub stars](https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white)](https://github.com/cortexproject/cortex/stargazers)  
+- **[Cortex](https://github.com/cortexproject/cortex)** [![GitHub_Stars](https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white)](https://github.com/cortexproject/cortex/stargazers)  
   CNCF-incubating horizontally scalable, multi-tenant Prometheus-as-a-Service storage engine supporting high-availability metric ingestion and PromQL evaluation.
 
-- **[Grafana Mimir](https://github.com/grafana/mimir)** [![GitHub stars](https://img.shields.io/github/stars/grafana/mimir?style=social&color=white)](https://github.com/grafana/mimir/stargazers)  
+- **[Grafana Mimir](https://github.com/grafana/mimir)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/mimir?style=social&color=white)](https://github.com/grafana/mimir/stargazers)  
   Horizontally scalable, multi-tenant open-source time-series database designed for 1B+ active series with object-storage persistence, query sharding, and Prometheus compatibility.
 
-- **[OpenTSDB](https://github.com/OpenTSDB/opentsdb)** [![GitHub stars](https://img.shields.io/github/stars/OpenTSDB/opentsdb?style=social&color=white)](https://github.com/OpenTSDB/opentsdb/stargazers)  
+- **[OpenTSDB](https://github.com/OpenTSDB/opentsdb)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenTSDB/opentsdb?style=social&color=white)](https://github.com/OpenTSDB/opentsdb/stargazers)  
   Distributed, scalable time-series database built atop Apache HBase and Cassandra engineered to store and serve billions of custom data points per day.
 
-- **[Uptrace](https://github.com/uptrace/uptrace)** [![GitHub stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
+- **[Uptrace](https://github.com/uptrace/uptrace)** [![GitHub_Stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
   OpenTelemetry-native APM and metrics tool backed by ClickHouse for querying custom metrics, traces, and logs with low storage overhead.
 
-- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
   OpenTelemetry Collector distribution with native Prometheus scraping, remote-write WAL buffering, and component-based metric relabeling pipelines.
 
-- **[Prometheus Pushgateway](https://github.com/prometheus/pushgateway)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/pushgateway?style=social&color=white)](https://github.com/prometheus/pushgateway/stargazers)  
+- **[Prometheus Pushgateway](https://github.com/prometheus/pushgateway)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/pushgateway?style=social&color=white)](https://github.com/prometheus/pushgateway/stargazers)  
   Essential open-source bridge allowing ephemeral and batch jobs to expose custom metrics to Prometheus.
 
-- **[Sloth](https://github.com/slok/sloth)** [![GitHub stars](https://img.shields.io/github/stars/slok/sloth?style=social&color=white)](https://github.com/slok/sloth/stargazers)  
+- **[Sloth](https://github.com/slok/sloth)** [![GitHub_Stars](https://img.shields.io/github/stars/slok/sloth?style=social&color=white)](https://github.com/slok/sloth/stargazers)  
   Easy-to-use Prometheus SLO generator creating multi-window, multi-burn-rate recording and alerting rules from custom SLI metrics.
 
-- **[Perses](https://github.com/perses/perses)** [![GitHub stars](https://img.shields.io/github/stars/perses/perses?style=social&color=white)](https://github.com/perses/perses/stargazers)  
+- **[Perses](https://github.com/perses/perses)** [![GitHub_Stars](https://img.shields.io/github/stars/perses/perses?style=social&color=white)](https://github.com/perses/perses/stargazers)  
   CNCF-sandboxed, GitOps-friendly open-source dashboarding and visualization tool for Prometheus and custom telemetry metrics.
 
-- **[OpenMetrics](https://github.com/OpenObservability/OpenMetrics)** [![GitHub stars](https://img.shields.io/github/stars/OpenObservability/OpenMetrics?style=social&color=white)](https://github.com/OpenObservability/OpenMetrics/stargazers)  
+- **[OpenMetrics](https://github.com/OpenObservability/OpenMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenObservability/OpenMetrics?style=social&color=white)](https://github.com/OpenObservability/OpenMetrics/stargazers)  
   CNCF standard specification and reference parser for transmitting cloud-native metrics at scale with native exemplar and histogram support.
 
-- **[Pyrra](https://github.com/pyrra-dev/pyrra)** [![GitHub stars](https://img.shields.io/github/stars/pyrra-dev/pyrra?style=social&color=white)](https://github.com/pyrra-dev/pyrra/stargazers)  
+- **[Pyrra](https://github.com/pyrra-dev/pyrra)** [![GitHub_Stars](https://img.shields.io/github/stars/pyrra-dev/pyrra?style=social&color=white)](https://github.com/pyrra-dev/pyrra/stargazers)  
   Kubernetes-native SLO management tool for Prometheus that automates error-budget tracking and burn-rate alerts from custom SLIs.
 
-- **[StatsD Exporter (Prometheus)](https://github.com/prometheus/statsd_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/statsd_exporter?style=social&color=white)](https://github.com/prometheus/statsd_exporter/stargazers)  
+- **[StatsD Exporter (Prometheus)](https://github.com/prometheus/statsd_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/statsd_exporter?style=social&color=white)](https://github.com/prometheus/statsd_exporter/stargazers)  
   Open-source bridge capturing UDP/TCP StatsD & DogStatsD custom metrics and exposing them for Prometheus scraping.
 
 ### 🧩 Frameworks for Building Custom Systems
@@ -184,4 +184,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚠️ Disclaimer
 
-Pricing, free-tier limits, company valuations, and GitHub star counts are point-in-time estimates and may change. Always verify current details on the official vendor or project pages.
+Pricing, free-tier limits, company valuations, and GitHub Stars_Counts are point-in-time estimates and may change. Always verify current details on the official vendor or project pages.
